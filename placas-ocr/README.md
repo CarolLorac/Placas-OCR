@@ -1,6 +1,7 @@
-# OCR de Placas Veiculares
+# OCR de Placas de Veículos
 
 Trabalho da disciplina de Processamento de Imagens — 9° semestre de Engenharia da Computação.
+
 Alunos: Caroline de Souza (220020414) e Matheus Alves  (220019306)
 
 O objetivo é detectar placas de veículos em fotos e usar OCR (reconhecimento de caracteres) para ler o texto delas.
